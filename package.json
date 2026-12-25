@@ -1,0 +1,19 @@
+{
+  "name": "drum-defence",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "드럼 리듬 액션과 판타지 디펜스가 결합된 모바일 지향 리듬 디펜스 게임",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vitest": "^5.1.2"
+  }
+}
